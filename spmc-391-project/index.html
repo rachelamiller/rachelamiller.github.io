@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olympic Lax Report | LA28 Mega Sporting Events Showcase</title>
+  <meta
+    name="description"
+    content="Olympic Lax Report — SPMC 391 demonstration website showcasing the official press release, social media campaign, Coca-Cola LA28 activation, and reflection for Lacrosse at the Los Angeles 2028 Olympic Games."
+  />
+
+  <!-- Google Fonts approximating Olympic Headline, Olympic Sans, and Olympic Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Utility Ribbon (Olympics.com style) -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__left">
+        <span class="utility-pill">SPMC 391</span>
+        <span class="utility-text">Academic Demonstration Only &bull; LA 2028 Lacrosse Campaign</span>
+      </div>
+      <div class="utility-bar__right">
+        <span class="utility-countdown" id="utility-countdown" aria-live="polite">
+          LA28 Lacrosse: July 24–29, 2028
+        </span>
+        <span class="utility-divider" aria-hidden="true">|</span>
+        <a href="#reflection" class="utility-btn">
+          Jump to Reflection
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Primary Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Olympic Lax Report Home">
+        <svg class="brand__rings" viewBox="0 0 112 52" width="56" height="26" aria-hidden="true">
+          <circle cx="20" cy="19" r="13" fill="none" stroke="#0081C8" stroke-width="3.6" />
+          <circle cx="56" cy="19" r="13" fill="none" stroke="#111315" stroke-width="3.6" />
+          <circle cx="92" cy="19" r="13" fill="none" stroke="#EE334E" stroke-width="3.6" />
+          <circle cx="38" cy="33" r="13" fill="none" stroke="#FCB131" stroke-width="3.6" />
+          <circle cx="74" cy="33" r="13" fill="none" stroke="#00A651" stroke-width="3.6" />
+        </svg>
+        <div class="brand__text">
+          <span class="brand__title">OLYMPIC LAX REPORT</span>
+          <span class="brand__sub">LA28 &bull; SPMC 391</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="main-nav__list">
+          <li><a href="#press-release" class="main-nav__link">Press Release</a></li>
+          <li><a href="#social-campaign" class="main-nav__link">Social &amp; Campaign</a></li>
+          <li><a href="#la28-hub" class="main-nav__link">LA28 Hub</a></li>
+          <li><a href="#sixes" class="main-nav__link">Sixes Format</a></li>
+          <li><a href="#timeline" class="main-nav__link">History</a></li>
+          <li><a href="#team" class="main-nav__link">Team</a></li>
+          <li><a href="#reflection" class="main-nav__link">Reflection</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#reflection" class="btn btn--primary btn--sm">Read Reflection</a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-drawer__list">
+        <li><a href="#press-release" class="mobile-drawer__link">Press Release</a></li>
+        <li><a href="#social-campaign" class="mobile-drawer__link">Social &amp; Campaign</a></li>
+        <li><a href="#la28-hub" class="mobile-drawer__link">LA28 Hub</a></li>
+        <li><a href="#sixes" class="mobile-drawer__link">Sixes Format</a></li>
+        <li><a href="#timeline" class="mobile-drawer__link">Olympic History</a></li>
+        <li><a href="#team" class="mobile-drawer__link">Editorial Team</a></li>
+        <li><a href="#reflection" class="mobile-drawer__link">Campaign Reflection</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Editorial Feature (Olympics.com Flagship Banner) -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <svg class="hero__field-svg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="la28Glow" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0081C8" stop-opacity="0.32" />
+              <stop offset="45%" stop-color="#FCB131" stop-opacity="0.16" />
+              <stop offset="100%" stop-color="#EE334E" stop-opacity="0.28" />
+            </linearGradient>
+            <pattern id="gridPattern" width="48" height="48" patternUnits="userSpaceOnUse">
+              <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+            </pattern>
+          </defs>
+          <rect width="1440" height="720" fill="#0B0E12" />
+          <rect width="1440" height="720" fill="url(#gridPattern)" />
+          <rect width="1440" height="720" fill="url(#la28Glow)" />
+          <!-- Stylized Lacrosse Sixes Field Lines -->
+          <g stroke="rgba(255,255,255,0.14)" stroke-width="2" fill="none" transform="translate(760, 80) rotate(-14)">
+            <rect x="0" y="0" width="640" height="400" rx="14" />
+            <line x1="320" y1="0" x2="320" y2="400" />
+            <circle cx="320" cy="200" r="46" />
+            <circle cx="90" cy="200" r="24" />
+            <circle cx="550" cy="200" r="24" />
+            <path d="M 90 120 A 80 80 0 0 1 90 280" stroke-dasharray="6 6" />
+            <path d="M 550 120 A 80 80 0 0 0 550 280" stroke-dasharray="6 6" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="hero__eyebrow-row">
+            <span class="tag tag--la28">LA 2028 &bull; OLYMPIC LACROSSE</span>
+            <span class="hero__meta">SPMC 391 Course Demonstration</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero__title">
+            LACROSSE RETURNS TO THE OLYMPIC STAGE
+          </h1>
+
+          <p class="hero__subtitle">
+            <strong>Olympic Lax Report</strong> brings together our SPMC 391 campaign for Lacrosse Sixes at the
+            Los Angeles 2028 Olympic Games — spotlighting American lacrosse culture, Exposition Park Stadium,
+            Team USA hopefuls, and the global road to LA28.
+          </p>
+
+          <p class="hero__bylines">
+            Produced by
+            <span>Rachel Miller</span>, <span>Lola Germany</span>, <span>Abril Montoya-Castro</span> &amp; <span>Logan Suhr</span>
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="#press-release" class="btn btn--light btn--lg">Read Press Release</a>
+            <a href="#social-campaign" class="btn btn--outline-light btn--lg">Explore Social &amp; Media</a>
+          </div>
+        </div>
+
+        <!-- Hero Right Feature Rail (Olympics.com Story Stack) -->
+        <aside class="hero__rail" aria-label="Featured Highlights">
+          <div class="rail-header">
+            <span class="rail-header__dot"></span>
+            <span>FEATURED COVERAGE</span>
+          </div>
+
+          <a href="#press-release" class="rail-card">
+            <span class="rail-card__kicker kicker--blue">FOR IMMEDIATE RELEASE</span>
+            <h2 class="rail-card__title">Lacrosse Makes Historic Return in LA 2028 Olympics at Exposition Park</h2>
+            <span class="rail-card__arrow">Read Press Release &rarr;</span>
+          </a>
+
+          <a href="#social-campaign" class="rail-card">
+            <span class="rail-card__kicker kicker--gold">SOCIAL &amp; OOH CAMPAIGN</span>
+            <h2 class="rail-card__title">Team USA Hopefuls, Road to LA28 &amp; Coca-Cola Billboard Activation</h2>
+            <span class="rail-card__arrow">View Campaign Media &rarr;</span>
+          </a>
+
+          <a href="#reflection" class="rail-card">
+            <span class="rail-card__kicker kicker--red">CAMPAIGN REFLECTION</span>
+            <h2 class="rail-card__title">Promoting American Culture to the World: Strategy, Audience &amp; Cohesion</h2>
+            <span class="rail-card__arrow">Read Reflection &rarr;</span>
+          </a>
+        </aside>
+      </div>
+
+      <!-- Olympic Rings Spectrum Accent Strip -->
+      <div class="spectrum-bar" aria-hidden="true">
+        <span style="background:#0081C8"></span>
+        <span style="background:#FCB131"></span>
+        <span style="background:#111315"></span>
+        <span style="background:#00A651"></span>
+        <span style="background:#EE334E"></span>
+      </div>
+    </section>
+
+    <!-- Section 1: Official Press Release -->
+    <section class="section section--white" id="press-release" aria-labelledby="press-release-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">OFFICIAL CAMPAIGN COMMUNICATION</span>
+            <h2 id="press-release-heading" class="section-title">PRESS RELEASE</h2>
+            <p class="section-desc">
+              Introducing Lacrosse Sixes, competition dates, and Exposition Park Stadium ahead of the sport's first Olympic medal tournament since 1908.
+            </p>
+          </div>
+          <div class="section-header__actions">
+            <a
+              href="assets/materials/spmc391-press-release.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary btn--sm"
+            >
+              Open Original PDF &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="press-layout">
+          <!-- Clean Editorial Press Release Sheet -->
+          <article class="press-sheet" aria-label="Official Press Release Text">
+            <div class="press-sheet__top">
+              <svg class="press-sheet__rings" viewBox="0 0 112 52" width="76" height="35" aria-hidden="true">
+                <circle cx="20" cy="19" r="13" fill="none" stroke="#0081C8" stroke-width="3.6" />
+                <circle cx="56" cy="19" r="13" fill="none" stroke="#111315" stroke-width="3.6" />
+                <circle cx="92" cy="19" r="13" fill="none" stroke="#EE334E" stroke-width="3.6" />
+                <circle cx="38" cy="33" r="13" fill="none" stroke="#FCB131" stroke-width="3.6" />
+                <circle cx="74" cy="33" r="13" fill="none" stroke="#00A651" stroke-width="3.6" />
+              </svg>
+              <span class="press-sheet__banner">FOR IMMEDIATE RELEASE</span>
+            </div>
+
+            <h3 class="press-sheet__headline">
+              LACROSSE MAKES HISTORIC RETURN IN LA 2028 OLYMPICS
+            </h3>
+
+            <div class="press-sheet__body">
+              <p>
+                <strong>Los Angeles &mdash;</strong> After a 120-year absence as an Olympic medal sport, lacrosse
+                returns to the Summer Games from July 24&ndash;29, 2028, taking center stage at Exposition Park
+                Stadium in the heart of Los Angeles.
+              </p>
+
+              <p>
+                Completed in 2018 as Los Angeles&rsquo;s newest open-air stadium, the 22,000-seat Exposition Park
+                Stadium is purpose-built for close-to-the-action intensity. Known globally as the home of LAFC
+                and Angel City FC, the venue&rsquo;s steep sightlines and electric atmosphere will amplify the
+                non-stop tempo of Lacrosse Sixes, a compact 6-on-6 format played across four eight-minute quarters
+                with rapid transition and high scoring. With six men&rsquo;s and six women&rsquo;s national teams
+                competing across five days of round-robin play before bronze and gold medal showdowns on July 29,
+                every session is engineered for nonstop drama under the Southern California sun and evening lights.
+              </p>
+
+              <p>
+                Olympic lacrosse runs July 24&ndash;29, 2028, with men&rsquo;s qualifying sessions during the day
+                and women&rsquo;s qualifying sessions in the evening, and both medal rounds concluding on Saturday,
+                July 29. Fans can follow every match live at Exposition Park Stadium or across global broadcast
+                and streaming coverage.
+              </p>
+            </div>
+
+            <div class="press-sheet__footer">
+              <span>###</span>
+              <span class="press-sheet__note">SPMC 391 Demonstration Press Release &bull; Olympic Lax Report</span>
+            </div>
+          </article>
+
+          <!-- Side Rail: Original PDF Preview + Release At-a-Glance -->
+          <aside class="press-aside" aria-label="Press Release Document and Quick Facts">
+            <div class="press-pdf-card">
+              <div class="press-pdf-card__header">
+                <span class="tag tag--la28">DESIGNED PDF SHEET</span>
+                <span class="press-pdf-card__meta">1 Page &bull; Visual Release</span>
+              </div>
+              <div class="press-pdf-card__frame">
+                <button
+                  type="button"
+                  class="press-pdf-card__preview-btn"
+                  id="press-preview-thumb-btn"
+                  aria-label="Expand original press release sheet"
+                >
+                  <img
+                    src="assets/materials/spmc391-press-release-preview.png"
+                    alt="Designed 1-page press release sheet: Lacrosse Makes Historic Return in LA 2028 Olympics"
+                  />
+                  <span class="campaign-card__zoom-pill">Click to Expand</span>
+                </button>
+              </div>
+              <div class="press-pdf-card__actions">
+                <button type="button" class="btn btn--dark btn--sm" id="open-press-modal-btn">
+                  Expand Sheet
+                </button>
+                <a
+                  href="assets/materials/spmc391-press-release.pdf"
+                  download="SPMC-391-Press-Release.pdf"
+                  class="btn btn--ghost btn--sm"
+                >
+                  Download PDF
+                </a>
+              </div>
+            </div>
+
+            <div class="press-facts-box">
+              <h4 class="press-facts-box__title">Release Key Details</h4>
+              <ul class="press-facts-list">
+                <li><strong>Tournament Dates:</strong> July 24&ndash;29, 2028</li>
+                <li><strong>Venue:</strong> Exposition Park Stadium (22,000 seats)</li>
+                <li><strong>Discipline:</strong> Lacrosse Sixes (6-on-6, 4 &times; 8 min)</li>
+                <li><strong>Daily Schedule:</strong> Men&rsquo;s day sessions &bull; Women&rsquo;s evening sessions</li>
+                <li><strong>Medal Showdowns:</strong> Saturday, July 29, 2028</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Social Media Posts & Visual Campaign Showcase -->
+    <section class="section section--gray" id="social-campaign" aria-labelledby="social-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">MULTI-CHANNEL VISUAL CAMPAIGN</span>
+            <h2 id="social-heading" class="section-title">SOCIAL MEDIA &amp; CAMPAIGN SHOWCASE</h2>
+            <p class="section-desc">
+              Athlete spotlights, qualification storytelling, host-city posters, and our Coca-Cola out-of-home billboard concept promoting LA 2028 Lacrosse.
+            </p>
+          </div>
+          <div class="section-header__actions">
+            <span class="count-badge" id="campaign-count">4 Campaign Pieces</span>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-bar" role="region" aria-label="Filter campaign media">
+          <div class="filter-pills" id="campaign-filters" role="tablist" aria-label="Campaign categories">
+            <button type="button" class="filter-pill is-active" data-category="all" role="tab" aria-selected="true">
+              All Campaign Media
+            </button>
+            <button type="button" class="filter-pill" data-category="Social Media Posts" role="tab" aria-selected="false">
+              Social Media Posts
+            </button>
+            <button type="button" class="filter-pill" data-category="Venue Poster" role="tab" aria-selected="false">
+              Venue Poster
+            </button>
+            <button type="button" class="filter-pill" data-category="Brand Activation" role="tab" aria-selected="false">
+              Brand Activation
+            </button>
+          </div>
+        </div>
+
+        <!-- Campaign Cards Grid (Populated from js/materials-data.js) -->
+        <div class="campaign-grid" id="campaign-grid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: LA28 Hub & Live Countdown (Dark Olympic Spotlight Band) -->
+    <section class="section section--dark" id="la28-hub" aria-labelledby="la28-heading">
+      <div class="container">
+        <div class="la28-grid">
+          <div class="la28-intro">
+            <span class="section-kicker section-kicker--gold">ROAD TO LOS ANGELES 2028</span>
+            <h2 id="la28-heading" class="section-title section-title--light">
+              LA28 TOURNAMENT HUB
+            </h2>
+            <p class="la28-lead">
+              For the first time since 1908, Olympic medals will be awarded in lacrosse.
+              Los Angeles welcomes six men's and six women's national teams for six days of fast-paced Sixes competition.
+            </p>
+
+            <!-- Live Countdown -->
+            <div class="countdown-box" aria-label="Countdown to LA28 Olympic Lacrosse">
+              <div class="countdown-box__label">COUNTDOWN TO JULY 24, 2028 FACE-OFF</div>
+              <div class="countdown-digits" id="la28-countdown">
+                <div class="countdown-unit">
+                  <span class="countdown-num" id="cd-days">---</span>
+                  <span class="countdown-caption">Days</span>
+                </div>
+                <div class="countdown-unit">
+                  <span class="countdown-num" id="cd-hours">--</span>
+                  <span class="countdown-caption">Hours</span>
+                </div>
+                <div class="countdown-unit">
+                  <span class="countdown-num" id="cd-mins">--</span>
+                  <span class="countdown-caption">Minutes</span>
+                </div>
+                <div class="countdown-unit">
+                  <span class="countdown-num" id="cd-secs">--</span>
+                  <span class="countdown-caption">Seconds</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Official Facts Modules -->
+          <div class="facts-grid">
+            <article class="fact-card">
+              <span class="fact-card__label">COMPETITION DATES</span>
+              <strong class="fact-card__value">July 24&ndash;29, 2028</strong>
+              <p class="fact-card__note">Five days of round-robin play leading into Saturday, July 29 medal showdowns.</p>
+            </article>
+
+            <article class="fact-card">
+              <span class="fact-card__label">OFFICIAL VENUE</span>
+              <strong class="fact-card__value">Exposition Park Stadium</strong>
+              <p class="fact-card__note">22,000-seat open-air home of LAFC and Angel City FC in Downtown Los Angeles.</p>
+            </article>
+
+            <article class="fact-card">
+              <span class="fact-card__label">OLYMPIC DISCIPLINE</span>
+              <strong class="fact-card__value">Lacrosse Sixes</strong>
+              <p class="fact-card__note">6-on-6 format engineered by World Lacrosse for compact, high-scoring play.</p>
+            </article>
+
+            <article class="fact-card">
+              <span class="fact-card__label">TOURNAMENT FIELD</span>
+              <strong class="fact-card__value">12 National Teams</strong>
+              <p class="fact-card__note">6 Men's teams &amp; 6 Women's teams competing for Gold, Silver, and Bronze.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Lacrosse Sixes Format Explainer -->
+    <section class="section section--gray" id="sixes" aria-labelledby="sixes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">DISCIPLINE BREAKDOWN</span>
+            <h2 id="sixes-heading" class="section-title">UNDERSTANDING OLYMPIC SIXES</h2>
+            <p class="section-desc">
+              How the Olympic Sixes format compares to traditional 10v10 field lacrosse for broadcast pacing, venue footprint, and athlete rosters.
+            </p>
+          </div>
+
+          <div class="format-switch" role="group" aria-label="Toggle lacrosse format view">
+            <button type="button" class="format-switch__btn is-active" data-format="sixes">
+              Olympic Sixes (LA28)
+            </button>
+            <button type="button" class="format-switch__btn" data-format="field">
+              Traditional Field (10v10)
+            </button>
+          </div>
+        </div>
+
+        <div class="format-panel" id="format-panel">
+          <!-- Updated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Olympic History Timeline -->
+    <section class="section section--white" id="timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">120-YEAR JOURNEY</span>
+            <h2 id="timeline-heading" class="section-title">LACROSSE AT THE OLYMPIC GAMES</h2>
+            <p class="section-desc">
+              Key historical milestones tracing lacrosse from early 20th-century medal play through demonstration appearances to LA28.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-track" id="timeline-track">
+          <!-- Populated dynamically from js/materials-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Editorial Team / SPMC 391 Contributors -->
+    <section class="section section--gray" id="team" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SPMC 391 CONTRIBUTORS</span>
+            <h2 id="team-heading" class="section-title">MEET THE EDITORIAL TEAM</h2>
+            <p class="team-intro-desc section-desc">
+              The four-person team behind Olympic Lax Report, producing the strategy, press release, visual campaign, and reflection.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-grid" id="team-grid">
+          <!-- Populated dynamically from js/materials-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Campaign Reflection & References (Final Section) -->
+    <section class="section section--white reflection-section" id="reflection" aria-labelledby="reflection-heading">
+      <div class="container">
+        <div class="reflection-shell">
+          <div class="reflection-header">
+            <span class="section-kicker">SPMC 391 CAPSTONE SYNTHESIS</span>
+            <h2 id="reflection-heading" class="section-title">CAMPAIGN REFLECTION</h2>
+            <p class="reflection-subtitle">
+              Strategy, audience focus, visual cohesion, and cultural competency behind our Los Angeles 2028 Lacrosse Sixes campaign.
+            </p>
+            <div class="spectrum-bar spectrum-bar--compact" aria-hidden="true">
+              <span style="background:#0081C8"></span>
+              <span style="background:#FCB131"></span>
+              <span style="background:#111315"></span>
+              <span style="background:#00A651"></span>
+              <span style="background:#EE334E"></span>
+            </div>
+          </div>
+
+          <div class="reflection-grid">
+            <div class="reflection-essay">
+              <div class="reflection-block">
+                <h3 class="reflection-block__title">Strategic Direction: Promoting American Culture to the World</h3>
+                <p>
+                  The route our group took with the project was promoting American culture to the world. This decision makes
+                  the most sense for us because we are highlighting lacrosse, which is a sport that originates in North
+                  America, and the sport is currently the most popular in the United States and Canada. I feel like if we had
+                  picked to promote the growth of the sport worldwide, we would have lost the ability to highlight the host
+                  city, Los Angeles, and Exposition Park Stadium, which is where the event was held. I also feel like our
+                  approach was safer in the sense of highlighting teams and athletes because qualifiers are not done. We can
+                  be fairly certain what athletes from the United States will be competing in the games, while we do not know
+                  exactly what other countries and athletes will qualify for lacrosse sixes.
+                </p>
+                <p>
+                  For our campaign concept we chose to go with a more visual approach, even making our press release appear in
+                  a visually appealing format. We used a lot of official Olympics branding like the iconic rings; we also used
+                  the official Los Angeles 2028 emblem. We also consistently highlighted players that are Team USA hopefuls in
+                  our pieces. We were really focused on not just promoting the sport, but also the host city and host country
+                  athletes.
+                </p>
+              </div>
+
+              <div class="reflection-block">
+                <h3 class="reflection-block__title">Target Audience &amp; Press Release Strategy</h3>
+                <p>
+                  Our target audience for the campaign is people who are interested in watching any Olympic sport in or
+                  outside of the United States, with a catering towards people who will be in Los Angeles towards the game.
+                  We wanted to promote and explain the sport as a whole since it has been 120 years since lacrosse appeared in
+                  the Olympics, and since lacrosse sixes are not a standard format. We also had a key emphasis on promoting
+                  the host city of Los Angeles and the Team USA players. We want people visiting the country to see how much we
+                  care about lacrosse and that Exposition Park Stadium will be a great place to go and watch it. We also want
+                  those who are already from the United States to learn about the sport if they do not already know it and
+                  start getting hype for their team and players.
+                </p>
+                <p>
+                  For our information on the sport, we decided on a press release. We felt this option was most appropriate
+                  due to the amount of information we needed to disclose about the sport compared to other aspects, especially
+                  since lacrosse sixes is not the standard format. We gave the release an aesthetic background and added the
+                  Olympic rings so it would be easy to distribute anywhere, including social media.
+                </p>
+              </div>
+
+              <div class="reflection-block">
+                <h3 class="reflection-block__title">Visual Deliverables: Venue Poster, Qualification Roadmap &amp; Social Media</h3>
+                <p>
+                  To promote the venue and host city experience, our group decided to make a digital poster with the Olympic
+                  rings at the top, with hopeful players from Team USA standing over a packed Exposition Park Stadium. It
+                  highlights the unique new stadium and shows fans that it would be an excellent venue to go watch the games
+                  in person. It also highlights the enhancement of watching a match within a big group of people and starts to
+                  build hype for the event.
+                </p>
+                <p>
+                  For our qualification and competition format piece, we decided to make a road map social media graphic. The
+                  graphic walks you through the format of all of the ways a team can possibly qualify for Los Angeles 2028. The
+                  graphic again features the iconic Olympic rings and the official Los Angeles 2028 emblem.
+                </p>
+                <p>
+                  We also decided to make a social media graphic featuring players to watch from Team USA, who are hopefuls for
+                  competing in the games in 2028. It features four players, two men and two women, and the graphics feature
+                  their name, their positions, and a picture of them. It is designed to be a four-slide Instagram carousel post.
+                </p>
+              </div>
+
+              <div class="reflection-block">
+                <h3 class="reflection-block__title">Brand Activation &amp; Digital Hub Integration</h3>
+                <p>
+                  We also decided to do a brand activation concept with one of the IOC&rsquo;s biggest and longest-running
+                  sponsors, Coca-Cola. We decided to make an out-of-home advertising concept on a billboard. The billboard
+                  again features two Team USA hopeful players, one for the men&rsquo;s team and one for the women&rsquo;s. The
+                  billboard also features the Los Angeles skyline in the background, the Los Angeles 2028 emblem, and the
+                  iconic Coca-Cola logo. We figured this fits Coke&rsquo;s advertising background well and highlights Team USA
+                  players and the city of Los Angeles.
+                </p>
+                <p>
+                  Our final piece is in the form of interactive digital content in the form of a website for the Los Angeles
+                  2028 Lacrosse Sixes information, which includes all of our other pieces inside of it. We felt like it would
+                  be an easy and efficient way to get information out and highlight the rest of our pieces. We based it off of
+                  the official Olympics website and titled ours &ldquo;Olympics LAX Report.&rdquo;
+                </p>
+              </div>
+
+              <div class="reflection-block">
+                <h3 class="reflection-block__title">Cultural Competency &amp; Campaign Cohesion</h3>
+                <p>
+                  The main way that cultural competency led into our campaign was just keeping it United States- and Los
+                  Angeles-centered, while not alienating the rest of the audience. We liked using majority visual pieces to
+                  keep it easy for everyone to try to understand the message we were trying to send with the visuals.
+                </p>
+                <p>
+                  The campaign, we feel, had strong cohesion due to most of our pieces blending together well and using a lot of
+                  the same concepts like highlighting the city of Los Angeles and Team USA hopefuls, and we tried to stay
+                  consistent with using official Olympics branding on the pieces as well. We feel that our pieces were not
+                  all over the place and will work together well especially when they are all integrated together on our
+                  website.
+                </p>
+              </div>
+            </div>
+
+            <!-- Reflection Summary Sidebar -->
+            <aside class="reflection-sidebar" aria-label="Campaign Pillars Summary">
+              <div class="reflection-pillar-card">
+                <span class="tag tag--la28">CAMPAIGN PILLARS</span>
+                <h4>Core Takeaways</h4>
+                <ul class="reflection-pillars-list">
+                  <li>
+                    <strong>Theme:</strong>
+                    <span>Promoting American lacrosse heritage and Los Angeles host-city energy to a global Olympic audience.</span>
+                  </li>
+                  <li>
+                    <strong>Visual Identity:</strong>
+                    <span>Consistent use of the Olympic rings, LA28 emblem, and Team USA hopeful athlete imagery.</span>
+                  </li>
+                  <li>
+                    <strong>Deliverable Suite:</strong>
+                    <span>Press Release, Venue Poster, Road to LA28 Graphic, Meet the Team Carousel, Coca-Cola OOH Billboard, and Olympic Lax Report Web Hub.</span>
+                  </li>
+                  <li>
+                    <strong>Purpose:</strong>
+                    <span>Created strictly for SPMC 391 academic demonstration purposes.</span>
+                  </li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+
+          <!-- References Block -->
+          <div class="references-box" id="references" aria-labelledby="references-heading">
+            <h3 id="references-heading" class="references-box__title">References</h3>
+            <ol class="references-list">
+              <li>
+                The Coca-Cola Company. (1946). <em>Coca-Cola logo</em> [Logo]. Wikimedia Commons.
+                <a href="https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg" target="_blank" rel="noopener noreferrer">
+                  https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg
+                </a>
+              </li>
+              <li>
+                Hunt, R. (2022). <em>North competes for Team USA at the 2022 World Lacrosse Women&rsquo;s World Championship</em> [Photograph]. Getty Images; Business Insider.
+                <a href="https://www.businessinsider.com/charlotte-north-lacrosse-athletes-unlimited-team-usa-interview-2022-7" target="_blank" rel="noopener noreferrer">
+                  https://www.businessinsider.com/charlotte-north-lacrosse-athletes-unlimited-team-usa-interview-2022-7
+                </a>
+              </li>
+              <li>
+                International Olympic Committee. (2026). <em>How to qualify for lacrosse at LA28 Olympics: The qualification system explained</em>. Olympics.com.
+                <a href="https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/LAC-LA28-Qualification-System.pdf" target="_blank" rel="noopener noreferrer">
+                  https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/LAC-LA28-Qualification-System.pdf
+                </a>
+              </li>
+              <li>
+                Los Angeles 2028 Organising Committee, Nike Design Team, &amp; Works Collective. (2020, September 1). <em>Los Angeles 2028 &ndash; Emblem</em> [Logo]. The Olympic Design.
+                <a href="https://www.theolympicdesign.com/olympic-games/emblems/los-angeles-2028/" target="_blank" rel="noopener noreferrer">
+                  https://www.theolympicdesign.com/olympic-games/emblems/los-angeles-2028/
+                </a>
+              </li>
+              <li>
+                Sewell, B. (2019, May 15). <em>Los Angeles skyline</em> [Icon]. Noun Project.
+                <a href="https://thenounproject.com/icon/los-angeles-skyline-2621646/" target="_blank" rel="noopener noreferrer">
+                  https://thenounproject.com/icon/los-angeles-skyline-2621646/
+                </a>
+              </li>
+              <li>
+                Tapia, R. (2023, June 22). <em>[Photograph of Brennan O&rsquo;Neill in United States senior debut]</em>. USA Lacrosse; World Lacrosse.
+                <a href="https://worldlacrosse.sport/hes-the-ultimate-threat-oneill-scores-a-hat-trick-in-united-states-senior-debut/" target="_blank" rel="noopener noreferrer">
+                  https://worldlacrosse.sport/hes-the-ultimate-threat-oneill-scores-a-hat-trick-in-united-states-senior-debut/
+                </a>
+              </li>
+              <li>
+                World Lacrosse. (2026, February 2). <em>Lacrosse qualification set for Olympic Games Los Angeles 2028</em>.
+                <a href="https://worldlacrosse.sport/lacrosse-qualification-set-for-olympic-games-los-angeles-2028/" target="_blank" rel="noopener noreferrer">
+                  https://worldlacrosse.sport/lacrosse-qualification-set-for-olympic-games-los-angeles-2028/
+                </a>
+              </li>
+              <li>
+                World Lacrosse. (2026, August 27). <em>World Lacrosse, Colorado Springs Sports Corporation to host historic 2027 World Lacrosse Sixes Championships in Olympic City USA</em>.
+                <a href="https://worldlacrosse.sport/world-lacrosse-colorado-springs-sports-corporation-to-host-historic-2027-world-lacrosse-sixes-championships-in-olympic-city-usa/" target="_blank" rel="noopener noreferrer">
+                  https://worldlacrosse.sport/world-lacrosse-colorado-springs-sports-corporation-to-host-historic-2027-world-lacrosse-sixes-championships-in-olympic-city-usa/
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Olympics.com-Inspired Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="spectrum-bar" aria-hidden="true">
+      <span style="background:#0081C8"></span>
+      <span style="background:#FCB131"></span>
+      <span style="background:#111315"></span>
+      <span style="background:#00A651"></span>
+      <span style="background:#EE334E"></span>
+    </div>
+
+    <div class="container footer__grid">
+      <div class="footer__brand-col">
+        <div class="footer__logo">
+          <svg viewBox="0 0 112 52" width="52" height="24" aria-hidden="true">
+            <circle cx="20" cy="19" r="13" fill="none" stroke="#0081C8" stroke-width="3.6" />
+            <circle cx="56" cy="19" r="13" fill="none" stroke="#FFFFFF" stroke-width="3.6" />
+            <circle cx="92" cy="19" r="13" fill="none" stroke="#EE334E" stroke-width="3.6" />
+            <circle cx="38" cy="33" r="13" fill="none" stroke="#FCB131" stroke-width="3.6" />
+            <circle cx="74" cy="33" r="13" fill="none" stroke="#00A651" stroke-width="3.6" />
+          </svg>
+          <span>OLYMPIC LAX REPORT</span>
+        </div>
+        <p class="footer__about">
+          An academic mega sporting events demonstration website created for <strong>SPMC 391</strong>, showcasing
+          our LA 2028 Lacrosse Sixes campaign, press release, social media assets, and reflection.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Campaign Sections</h3>
+        <ul class="footer__links">
+          <li><a href="#press-release">Press Release</a></li>
+          <li><a href="#social-campaign">Social &amp; Campaign Media</a></li>
+          <li><a href="#la28-hub">LA28 Tournament Hub</a></li>
+          <li><a href="#sixes">Olympic Sixes Format</a></li>
+          <li><a href="#timeline">Olympic Lacrosse History</a></li>
+          <li><a href="#reflection">Reflection &amp; References</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Contributors</h3>
+        <ul class="footer__links">
+          <li><a href="#team">Rachel Miller</a></li>
+          <li><a href="#team">Lola Germany</a></li>
+          <li><a href="#team">Abril Montoya-Castro</a></li>
+          <li><a href="#team">Logan Suhr</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Event Snapshot</h3>
+        <ul class="footer__links footer__links--plain">
+          <li>Host City: Los Angeles, USA</li>
+          <li>Dates: July 24&ndash;29, 2028</li>
+          <li>Venue: Exposition Park Stadium</li>
+          <li>Course: SPMC 391 (Demo Only)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>
+          &copy; 2026&ndash;2028 Olympic Lax Report &bull; Rachel Miller, Lola Germany, Abril Montoya-Castro &amp; Logan Suhr.
+        </p>
+        <p class="footer__disclaimer">
+          For SPMC 391 educational demonstration purposes only. Inspired by Olympics.com; not affiliated with the IOC, LA28, or Coca-Cola.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Media Lightbox / Document Viewer Modal -->
+  <div class="modal" id="media-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="document">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close media viewer">&times;</button>
+      <div class="modal__body" id="modal-body">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/materials-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
