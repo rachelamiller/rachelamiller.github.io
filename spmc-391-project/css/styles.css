@@ -1813,6 +1813,36 @@ code {
   flex: 1;
 }
 
+.campaign-slides {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 12px;
+  flex: 1;
+}
+
+.campaign-slide-item {
+  background: var(--bg-gray);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+}
+
+.campaign-slide-item__label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.campaign-slide-item__text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--text-secondary);
+}
+
 .campaign-card__hashtags {
   font-size: 12px;
   font-weight: 600;

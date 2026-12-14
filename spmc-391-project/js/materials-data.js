@@ -52,13 +52,30 @@ window.OLYMPIC_LAX_DATA = {
         "Meet the team social media graphic featuring Team USA lacrosse hopefuls Ally Kennedy, CJ Kirst, Michael Sowers, and Marie McCool",
       wide: false,
       summary:
-        "A four-slide Instagram carousel spotlighting two women's and two men's Team USA hopefuls — Ally Kennedy (Midfield), CJ Kirst (Attack), Michael Sowers (Attack), and Marie McCool (Midfield).",
-      caption:
-        "Four names to circle on your road to Los Angeles. Meet the Team USA Lacrosse 2028 Olympic hopefuls bringing speed, precision, and hometown pride to Exposition Park Stadium.",
+        "A four-slide Instagram carousel spotlighting two women's and two men's Team USA hopefuls — Ally Kennedy (Midfield), Marie McCool (Midfield), CJ Kirst (Attack), and Michael Sowers (Attack).",
+      caption: "",
+      slideCaptions: [
+        {
+          label: "1. Ally Kennedy",
+          text: "Meet Ally Kennedy! 🇺🇸🥍 A talented midfielder representing Team USA and chasing the dream of competing on the biggest stage. Keep an eye out for Ally as we look ahead to LA 2028! ❤️🤍💙"
+        },
+        {
+          label: "2. Marie McCool",
+          text: "Introducing Marie McCool! 🇺🇸🥍 Bringing talent, hard work, and dedication to Team USA. The road to LA 2028 is on, and Marie is ready to make her mark! ❤️🤍💙"
+        },
+        {
+          label: "3. CJ Kirst",
+          text: "Meet CJ Kirst! 🇺🇸🥍 A rising star at attack with his sights set on the 2028 Olympics. The journey to LA is just getting started! Let’s go, Team USA! ❤️🤍💙"
+        },
+        {
+          label: "4. Michael Sowers",
+          text: "Introducing Michael Sowers! 🇺🇸🥍 Representing Team USA with his eyes on LA 2028. The excitement is building as the countdown to the Olympics continues! ❤️🤍💙"
+        }
+      ],
       hashtags: "#LA28 #OlympicLacrosse #TeamUSA #LacrosseSixes #MeetTheTeam",
       details: [
-        "Players featured: Ally Kennedy (Midfield), CJ Kirst (Attack), Michael Sowers (Attack), and Marie McCool (Midfield).",
-        "Designed to build early domestic hype and introduce key American stars ahead of official Olympic roster selection."
+        "Players featured: Ally Kennedy (Midfield), Marie McCool (Midfield), CJ Kirst (Attack), and Michael Sowers (Attack).",
+        "Designed as a four-slide Instagram carousel to build early domestic hype and introduce key American stars ahead of official Olympic roster selection."
       ]
     },
     {

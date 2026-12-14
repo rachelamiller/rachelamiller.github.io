@@ -77,6 +77,26 @@
     return data.campaignMedia.filter((item) => item.category === state.category);
   }
 
+  function renderCaptionMarkup(item) {
+    if (Array.isArray(item.slideCaptions) && item.slideCaptions.length > 0) {
+      return `
+        <div class="campaign-slides">
+          ${item.slideCaptions
+            .map(
+              (slide) => `
+              <div class="campaign-slide-item">
+                <strong class="campaign-slide-item__label">${escapeHtml(slide.label)}</strong>
+                <p class="campaign-slide-item__text">${escapeHtml(slide.text)}</p>
+              </div>
+            `
+            )
+            .join("")}
+        </div>
+      `;
+    }
+    return `<p class="campaign-card__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>`;
+  }
+
   function renderCampaignMedia() {
     if (!campaignGridEl) return;
     const items = getFilteredCampaignMedia();
@@ -117,7 +137,7 @@
                 <span class="material-card__category">${escapeHtml(item.category)}</span>
               </div>
               <h3 class="campaign-card__title">${escapeHtml(item.title)}</h3>
-              <p class="campaign-card__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>
+              ${renderCaptionMarkup(item)}
               <p class="campaign-card__hashtags">${escapeHtml(item.hashtags)}</p>
 
               <div class="campaign-card__footer">
@@ -219,7 +239,11 @@
       <div class="modal__preview modal__preview--image">
         <img src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.imageAlt)}" />
       </div>
-      <p class="modal__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>
+      ${
+        Array.isArray(item.slideCaptions) && item.slideCaptions.length > 0
+          ? renderCaptionMarkup(item)
+          : `<p class="modal__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>`
+      }
       <p class="campaign-card__hashtags">${escapeHtml(item.hashtags)}</p>
       <p>${escapeHtml(item.summary)}</p>
       <ul class="modal__highlights">
