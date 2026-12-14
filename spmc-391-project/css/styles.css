@@ -1843,6 +1843,234 @@ code {
   color: var(--text-secondary);
 }
 
+/* ==========================================================================
+   Instagram Carousel Overlay Post (Meet the Team)
+   ========================================================================== */
+.ig-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-light);
+  background: var(--bg-white);
+}
+
+.ig-header__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ig-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0081c8, #ee334e, #fcb131);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.ig-username {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.15;
+}
+
+.ig-verified {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--olympic-blue);
+  color: #ffffff;
+  font-size: 9px;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+.ig-location {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.ig-stage {
+  position: relative;
+  background: #0b0e12;
+  padding: 12px 12px 126px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.ig-stage--modal {
+  border-radius: var(--radius-md);
+  padding: 16px 16px 124px;
+  margin-bottom: 14px;
+}
+
+.ig-slide-trigger {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.ig-slide-img {
+  width: auto;
+  max-width: 100%;
+  max-height: 390px;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+.ig-stage--modal .ig-slide-img {
+  max-height: 50vh;
+}
+
+.ig-counter {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(17, 19, 21, 0.78);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(6px);
+}
+
+.ig-nav-btn {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(17, 19, 21, 0.72);
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(4px);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.ig-nav-btn:hover {
+  background: var(--olympic-blue);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.ig-nav-btn--prev {
+  left: 10px;
+}
+
+.ig-nav-btn--next {
+  right: 10px;
+}
+
+.ig-caption-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 18px 14px 12px;
+  background: linear-gradient(
+    to top,
+    rgba(11, 14, 18, 0.96) 0%,
+    rgba(11, 14, 18, 0.88) 72%,
+    rgba(11, 14, 18, 0) 100%
+  );
+  color: #ffffff;
+  pointer-events: none;
+}
+
+.ig-caption-overlay__badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.16);
+  color: var(--olympic-yellow);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 5px;
+}
+
+.ig-caption-overlay__text {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.ig-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-light);
+  background: var(--bg-white);
+}
+
+.ig-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+  color: var(--text-primary);
+}
+
+.ig-heart {
+  color: var(--olympic-red);
+}
+
+.ig-bookmark {
+  font-size: 17px;
+  color: var(--text-primary);
+}
+
+.ig-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ig-dots--modal {
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.ig-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #cfd5df;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.ig-dot.is-active {
+  background: var(--olympic-blue);
+  transform: scale(1.25);
+}
+
 .campaign-card__hashtags {
   font-size: 12px;
   font-weight: 600;

@@ -8,7 +8,8 @@
 
   const state = {
     category: "all",
-    format: "sixes"
+    format: "sixes",
+    meetSlideIndex: 0
   };
 
   // DOM References
@@ -97,6 +98,104 @@
     return `<p class="campaign-card__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>`;
   }
 
+  function renderInstagramCard(item) {
+    const slides = item.slideCaptions || [];
+    const activeIdx = Math.max(0, Math.min(state.meetSlideIndex, slides.length - 1));
+    const activeSlide = slides[activeIdx];
+
+    return `
+      <article class="campaign-card campaign-card--instagram" data-id="${escapeHtml(item.id)}">
+        <div class="ig-header">
+          <div class="ig-header__user">
+            <span class="ig-avatar" aria-hidden="true">USA</span>
+            <div>
+              <div class="ig-username">olympiclaxreport <span class="ig-verified" title="Demo Account">&#10003;</span></div>
+              <div class="ig-location">Los Angeles 2028 &bull; Team USA</div>
+            </div>
+          </div>
+          <span class="campaign-card__platform">${escapeHtml(item.platform)}</span>
+        </div>
+
+        <div class="ig-stage" data-ig-carousel="card">
+          <button
+            type="button"
+            class="ig-slide-trigger"
+            data-open-media="${escapeHtml(item.id)}"
+            aria-label="Inspect ${escapeHtml(activeSlide.label)} full size"
+          >
+            <img
+              class="ig-slide-img"
+              src="${escapeHtml(activeSlide.imageUrl)}"
+              alt="${escapeHtml(activeSlide.imageAlt)}"
+            />
+          </button>
+
+          <span class="ig-counter" aria-live="polite">${activeIdx + 1} / ${slides.length}</span>
+
+          <button type="button" class="ig-nav-btn ig-nav-btn--prev" data-ig-prev aria-label="Previous player slide">
+            &#8249;
+          </button>
+          <button type="button" class="ig-nav-btn ig-nav-btn--next" data-ig-next aria-label="Next player slide">
+            &#8250;
+          </button>
+
+          <div class="ig-caption-overlay">
+            <div class="ig-caption-overlay__badge">${escapeHtml(activeSlide.label)}</div>
+            <p class="ig-caption-overlay__text">
+              <strong>olympiclaxreport</strong> ${escapeHtml(activeSlide.text)}
+            </p>
+          </div>
+        </div>
+
+        <div class="ig-controls-bar">
+          <div class="ig-actions" aria-hidden="true">
+            <span class="ig-heart">&#9825;</span>
+            <span>&#128172;</span>
+            <span>&#10148;</span>
+          </div>
+          <div class="ig-dots" role="tablist" aria-label="Select Team USA player slide">
+            ${slides
+              .map(
+                (s, idx) => `
+                <button
+                  type="button"
+                  class="ig-dot${idx === activeIdx ? " is-active" : ""}"
+                  data-ig-dot="${idx}"
+                  role="tab"
+                  aria-selected="${idx === activeIdx ? "true" : "false"}"
+                  aria-label="Slide ${idx + 1}: ${escapeHtml(s.label)}"
+                ></button>
+              `
+              )
+              .join("")}
+          </div>
+          <span class="ig-bookmark" aria-hidden="true">&#9734;</span>
+        </div>
+
+        <div class="campaign-card__body">
+          <div class="campaign-card__meta">
+            <span class="material-card__category">${escapeHtml(item.category)}</span>
+          </div>
+          <h3 class="campaign-card__title">${escapeHtml(item.title)}</h3>
+          <p class="campaign-card__hashtags">${escapeHtml(item.hashtags)}</p>
+
+          <div class="campaign-card__footer">
+            <button type="button" class="card-open-btn" data-open-media="${escapeHtml(item.id)}">
+              View All 4 Slides &amp; Details &rarr;
+            </button>
+            <a
+              href="${escapeHtml(item.imageUrl)}"
+              download
+              class="campaign-card__download"
+            >
+              Download 4-Up Sheet
+            </a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
   function renderCampaignMedia() {
     if (!campaignGridEl) return;
     const items = getFilteredCampaignMedia();
@@ -107,6 +206,9 @@
 
     campaignGridEl.innerHTML = items
       .map((item) => {
+        if (Array.isArray(item.slideCaptions) && item.slideCaptions.length > 0) {
+          return renderInstagramCard(item);
+        }
         const wideClass = item.wide ? " campaign-card--wide" : "";
         return `
           <article class="campaign-card${wideClass}" data-id="${escapeHtml(item.id)}">
@@ -161,6 +263,42 @@
     campaignGridEl.querySelectorAll("[data-open-media]").forEach((btn) => {
       btn.addEventListener("click", () => {
         openMediaModal(btn.getAttribute("data-open-media"));
+      });
+    });
+
+    bindInstagramCarouselEvents(campaignGridEl);
+  }
+
+  function bindInstagramCarouselEvents(root) {
+    const meetItem = data.campaignMedia.find((entry) => Array.isArray(entry.slideCaptions));
+    if (!meetItem) return;
+    const total = meetItem.slideCaptions.length;
+
+    const prevBtn = root.querySelector("[data-ig-prev]");
+    const nextBtn = root.querySelector("[data-ig-next]");
+    const dotBtns = root.querySelectorAll("[data-ig-dot]");
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        state.meetSlideIndex = (state.meetSlideIndex - 1 + total) % total;
+        renderCampaignMedia();
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        state.meetSlideIndex = (state.meetSlideIndex + 1) % total;
+        renderCampaignMedia();
+      });
+    }
+
+    dotBtns.forEach((dot) => {
+      dot.addEventListener("click", (e) => {
+        e.stopPropagation();
+        state.meetSlideIndex = Number(dot.getAttribute("data-ig-dot")) || 0;
+        renderCampaignMedia();
       });
     });
   }
@@ -230,6 +368,89 @@
     const item = data.campaignMedia.find((entry) => entry.id === id);
     if (!item || !modalBody) return;
 
+    if (Array.isArray(item.slideCaptions) && item.slideCaptions.length > 0) {
+      const slides = item.slideCaptions;
+      const renderModalCarousel = () => {
+        const activeIdx = Math.max(0, Math.min(state.meetSlideIndex, slides.length - 1));
+        const activeSlide = slides[activeIdx];
+        modalBody.innerHTML = `
+          <span class="tag tag--la28">${escapeHtml(item.category)} &bull; ${escapeHtml(item.platform)}</span>
+          <h2 id="modal-title" class="modal__title">${escapeHtml(item.title)}</h2>
+          <p class="modal__meta">
+            <strong>Channel:</strong> @olympiclaxreport &bull; <strong>Slide ${activeIdx + 1} of ${slides.length}:</strong> ${escapeHtml(activeSlide.label)}
+          </p>
+          <div class="ig-stage ig-stage--modal">
+            <img
+              class="ig-slide-img"
+              src="${escapeHtml(activeSlide.imageUrl)}"
+              alt="${escapeHtml(activeSlide.imageAlt)}"
+            />
+            <span class="ig-counter">${activeIdx + 1} / ${slides.length}</span>
+            <button type="button" class="ig-nav-btn ig-nav-btn--prev" data-modal-ig-prev aria-label="Previous player slide">&#8249;</button>
+            <button type="button" class="ig-nav-btn ig-nav-btn--next" data-modal-ig-next aria-label="Next player slide">&#8250;</button>
+            <div class="ig-caption-overlay">
+              <div class="ig-caption-overlay__badge">${escapeHtml(activeSlide.label)}</div>
+              <p class="ig-caption-overlay__text">
+                <strong>olympiclaxreport</strong> ${escapeHtml(activeSlide.text)}
+              </p>
+            </div>
+          </div>
+          <div class="ig-dots ig-dots--modal" role="tablist" aria-label="Select slide">
+            ${slides
+              .map(
+                (s, idx) => `
+                <button
+                  type="button"
+                  class="ig-dot${idx === activeIdx ? " is-active" : ""}"
+                  data-modal-ig-dot="${idx}"
+                  aria-label="Slide ${idx + 1}: ${escapeHtml(s.label)}"
+                ></button>
+              `
+              )
+              .join("")}
+          </div>
+          <p class="campaign-card__hashtags">${escapeHtml(item.hashtags)}</p>
+          <p>${escapeHtml(item.summary)}</p>
+          <div class="modal__actions">
+            <a class="btn btn--primary" href="${escapeHtml(activeSlide.imageUrl)}" target="_blank" rel="noopener noreferrer">
+              Open Active Slide Image
+            </a>
+            <a class="btn btn--ghost" href="${escapeHtml(item.imageUrl)}" download>
+              Download Combined 4-Up Sheet
+            </a>
+          </div>
+        `;
+
+        const prev = modalBody.querySelector("[data-modal-ig-prev]");
+        const next = modalBody.querySelector("[data-modal-ig-next]");
+        if (prev) {
+          prev.addEventListener("click", () => {
+            state.meetSlideIndex = (state.meetSlideIndex - 1 + slides.length) % slides.length;
+            renderModalCarousel();
+            renderCampaignMedia();
+          });
+        }
+        if (next) {
+          next.addEventListener("click", () => {
+            state.meetSlideIndex = (state.meetSlideIndex + 1) % slides.length;
+            renderModalCarousel();
+            renderCampaignMedia();
+          });
+        }
+        modalBody.querySelectorAll("[data-modal-ig-dot]").forEach((dot) => {
+          dot.addEventListener("click", () => {
+            state.meetSlideIndex = Number(dot.getAttribute("data-modal-ig-dot")) || 0;
+            renderModalCarousel();
+            renderCampaignMedia();
+          });
+        });
+      };
+
+      renderModalCarousel();
+      openModal(mediaModal);
+      return;
+    }
+
     modalBody.innerHTML = `
       <span class="tag tag--la28">${escapeHtml(item.category)} &bull; ${escapeHtml(item.platform)}</span>
       <h2 id="modal-title" class="modal__title">${escapeHtml(item.title)}</h2>
@@ -239,11 +460,7 @@
       <div class="modal__preview modal__preview--image">
         <img src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.imageAlt)}" />
       </div>
-      ${
-        Array.isArray(item.slideCaptions) && item.slideCaptions.length > 0
-          ? renderCaptionMarkup(item)
-          : `<p class="modal__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>`
-      }
+      <p class="modal__caption">&ldquo;${escapeHtml(item.caption)}&rdquo;</p>
       <p class="campaign-card__hashtags">${escapeHtml(item.hashtags)}</p>
       <p>${escapeHtml(item.summary)}</p>
       <ul class="modal__highlights">

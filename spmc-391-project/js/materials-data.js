@@ -57,18 +57,26 @@ window.OLYMPIC_LAX_DATA = {
       slideCaptions: [
         {
           label: "1. Ally Kennedy",
+          imageUrl: "assets/materials/meet-team-1-ally-kennedy.png",
+          imageAlt: "Team USA Lacrosse 2028 Olympic Hopeful card for midfielder Ally Kennedy",
           text: "Meet Ally Kennedy! 🇺🇸🥍 A talented midfielder representing Team USA and chasing the dream of competing on the biggest stage. Keep an eye out for Ally as we look ahead to LA 2028! ❤️🤍💙"
         },
         {
           label: "2. Marie McCool",
+          imageUrl: "assets/materials/meet-team-2-marie-mccool.png",
+          imageAlt: "Team USA Lacrosse 2028 Olympic Hopeful card for midfielder Marie McCool",
           text: "Introducing Marie McCool! 🇺🇸🥍 Bringing talent, hard work, and dedication to Team USA. The road to LA 2028 is on, and Marie is ready to make her mark! ❤️🤍💙"
         },
         {
           label: "3. CJ Kirst",
+          imageUrl: "assets/materials/meet-team-3-cj-kirst.png",
+          imageAlt: "Team USA Lacrosse 2028 Olympic Hopeful card for attackman CJ Kirst",
           text: "Meet CJ Kirst! 🇺🇸🥍 A rising star at attack with his sights set on the 2028 Olympics. The journey to LA is just getting started! Let’s go, Team USA! ❤️🤍💙"
         },
         {
           label: "4. Michael Sowers",
+          imageUrl: "assets/materials/meet-team-4-michael-sowers.png",
+          imageAlt: "Team USA Lacrosse 2028 Olympic Hopeful card for attackman Michael Sowers",
           text: "Introducing Michael Sowers! 🇺🇸🥍 Representing Team USA with his eyes on LA 2028. The excitement is building as the countdown to the Olympics continues! ❤️🤍💙"
         }
       ],
